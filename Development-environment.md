@@ -3,6 +3,9 @@ Docker and docker-compose are needed.
 
 Installation instructions are available [here](https://docs.docker.com/compose/install/)
 
+## Arch/Manjaro Linux
+Install the `docker` + `docker-compose` packages from AUR. 
+
 # Configuration
 The code from the repository does not works right away, some configuration is needed.
 
