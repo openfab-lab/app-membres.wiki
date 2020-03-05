@@ -1,5 +1,9 @@
-# Get the project to run
+# Requirements
+Docker and docker-compose are needed.
 
+Installation instructions are available [here](https://docs.docker.com/compose/install/)
+
+# Configuration
 The code from the repository does not works right away, some configuration is needed.
 
 ### Create a `.env` file
