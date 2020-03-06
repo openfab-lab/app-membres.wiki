@@ -1,10 +1,16 @@
 # Requirements
 Docker and docker-compose are needed.
-
+## Install
+### Mainstream OS
 Installation instructions are available [here](https://docs.docker.com/compose/install/)
 
-## Arch/Manjaro Linux
+### Arch/Manjaro Linux
 Install the `docker` + `docker-compose` packages from AUR. 
+
+## Docker 101 
+1. [What is Docker and what it can do for you?](https://www.youtube.com/watch?v=EmrikChpdfY) [in 20 minutes] with examples  
+1. [Docker compose tutorial for beginners](https://www.youtube.com/watch?v=4EqysCR3mjo) by example [all you need to know]  
+
 
 # Configuration
 The code from the repository does not works right away, some configuration is needed.
