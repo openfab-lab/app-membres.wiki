@@ -31,7 +31,10 @@ POSTGRES_PASSWORD=123
 ```
 
 ### Create sequelize-cli config
-It should be located at `config/database.json` and contains something of this kind :
+[Optional] Used to apply database updates, and to load test data
+
+
+Create a file at `config/database.json` that contains something of this kind :
 ```json
 {
   "development": {
@@ -56,15 +59,3 @@ environment:
   POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
 ```
 to `postgresql` configuration
-
-### Fix registration problem
-An email is to be sent on registration, which will fail with the dev parameters.
-You need to edit `controllers/inscription/etape4.js` and comment the lines responsible for the message e.g : 
-```javascript
-return mailgun.sendMessage(message)
-   .then(result => {
-// ...
-   })
-```
-
-`@todo: use NODE_ENV to conditionally skip mail sending ?`
