@@ -1,9 +1,3 @@
-L'objectif de ce document est de rassembler les notes concernant les fonctions et l'utilisation de l'app. Ainsi que de préciser ce qui est implémenté, en cours et à faire.
-
-_je commence en français, you're welcome to help and to translate it in any language you want.  
-The following will also explain where we are at, and on what we need help.  
-**Qapla'**_
-
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [Roadmap?](#roadmap)
