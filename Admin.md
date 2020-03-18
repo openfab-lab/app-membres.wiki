@@ -16,3 +16,6 @@ Le texte se trouve dans `/src/controllers/inscription/etape4.js#L34-L37`, balise
       text: 'Bienvenue chez nous!'
     };
 ```
+
+Ce qui active un envoi par https://www.mailgun.com/  
+
