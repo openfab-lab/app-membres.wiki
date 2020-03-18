@@ -5,7 +5,6 @@
 	- [website](#website)
 	- [appMembre](#appmembre)
 	- [inscription](#inscription)
-	- [welcome mail](#welcome-mail)
 	- [Registre BDD](#registre-bdd)
 
 <!-- /TOC -->
@@ -96,10 +95,6 @@ Ex: #16 121593 wants to merge xxx.xxx, satblip approved these changes, 121593 me
 
 ### inscription
 Les pages sont ici: https://github.com/openfab-lab/app-membres/tree/master/src/views/inscription
-
-### welcome mail
-https://www.mailgun.com/  
-?? à compléter.
 
 ### Registre BDD
 Où est stocké la BDD, est-ce qu'on a accès en consultation, édition manuelle?   
