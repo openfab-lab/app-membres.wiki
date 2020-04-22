@@ -85,6 +85,8 @@ Comment aider sur le contenu, le design? Issue>branche>PR>review
 https://github.com/openfab-lab/app-membres/tree/master/src/views  
 ?? à compléter.
 
+L'IP local est : [http://localhost:19461/](http://localhost:19461/)
+
 ### appMembre
 La techno utilisée? comment tester en local avant PR? voir README  
 - Comment aider sur une fonctionnalité? Issue>branche>PR>review  
